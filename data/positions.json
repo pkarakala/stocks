@@ -14,7 +14,13 @@
       "signal_score": 0.755,
       "position_size_pct": 0.5,
       "high_water": 0.0,
-      "rationale": "EMA9/21 bullish; IV rank 12% (cheap); RS +13.4% vs SPY"
+      "rationale": "EMA9/21 bullish; IV rank 12% (cheap); RS +13.4% vs SPY",
+      "current_premium": 0.4383,
+      "current_underlying": 15.1,
+      "pnl_pct": -6.74,
+      "pnl_dollars": -31.7,
+      "days_held": 1,
+      "dte_remaining": 41
     },
     {
       "ticker": "AMZN",
@@ -30,7 +36,13 @@
       "signal_score": 0.74,
       "position_size_pct": 0.5,
       "high_water": 0.0,
-      "rationale": "EMA9/21 bullish; IV rank 27% (cheap); RS +5.8% vs SPY"
+      "rationale": "EMA9/21 bullish; IV rank 27% (cheap); RS +5.8% vs SPY",
+      "current_premium": 4.287,
+      "current_underlying": 274.21,
+      "pnl_pct": -21.77,
+      "pnl_dollars": -119.3,
+      "days_held": 1,
+      "dte_remaining": 41
     },
     {
       "ticker": "PLTR",
@@ -45,8 +57,14 @@
       "contracts": 1,
       "signal_score": 0.74,
       "position_size_pct": 0.5,
-      "high_water": 0.0,
-      "rationale": "EMA9/21 bullish; IV rank 28% (cheap); RS +26.6% vs SPY"
+      "high_water": 0.055540016923051876,
+      "rationale": "EMA9/21 bullish; IV rank 28% (cheap); RS +26.6% vs SPY",
+      "current_premium": 6.7871,
+      "current_underlying": 208.16,
+      "pnl_pct": 5.55,
+      "pnl_dollars": 35.71,
+      "days_held": 1,
+      "dte_remaining": 41
     },
     {
       "ticker": "APP",
@@ -61,8 +79,14 @@
       "contracts": 1,
       "signal_score": 0.74,
       "position_size_pct": 0.5,
-      "high_water": 0.0,
-      "rationale": "EMA9/21 bullish; IV rank 25% (cheap); RS +30.6% vs SPY"
+      "high_water": 0.05345298164567632,
+      "rationale": "EMA9/21 bullish; IV rank 25% (cheap); RS +30.6% vs SPY",
+      "current_premium": 20.5634,
+      "current_underlying": 505.65,
+      "pnl_pct": 5.35,
+      "pnl_dollars": 104.34,
+      "days_held": 1,
+      "dte_remaining": 41
     },
     {
       "ticker": "CEG",
@@ -78,7 +102,13 @@
       "signal_score": 0.74,
       "position_size_pct": 0.5,
       "high_water": 0.0,
-      "rationale": "EMA9/21 bullish; IV rank 28% (cheap); RS +8.6% vs SPY"
+      "rationale": "EMA9/21 bullish; IV rank 28% (cheap); RS +8.6% vs SPY",
+      "current_premium": 7.7542,
+      "current_underlying": 280.65,
+      "pnl_pct": -19.73,
+      "pnl_dollars": -190.58,
+      "days_held": 1,
+      "dte_remaining": 41
     },
     {
       "ticker": "VST",
@@ -94,7 +124,13 @@
       "signal_score": 0.74,
       "position_size_pct": 0.5,
       "high_water": 0.0,
-      "rationale": "EMA9/21 bullish; IV rank 17% (cheap); RS +17.3% vs SPY"
+      "rationale": "EMA9/21 bullish; IV rank 17% (cheap); RS +17.3% vs SPY",
+      "current_premium": 4.2063,
+      "current_underlying": 148.74,
+      "pnl_pct": -9.54,
+      "pnl_dollars": -44.37,
+      "days_held": 1,
+      "dte_remaining": 41
     },
     {
       "ticker": "KTOS",
@@ -110,7 +146,13 @@
       "signal_score": 0.74,
       "position_size_pct": 0.5,
       "high_water": 0.0,
-      "rationale": "EMA9/21 bullish; IV rank 24% (cheap); RS +17.7% vs SPY"
+      "rationale": "EMA9/21 bullish; IV rank 24% (cheap); RS +17.7% vs SPY",
+      "current_premium": 1.0031,
+      "current_underlying": 33.61,
+      "pnl_pct": -12.01,
+      "pnl_dollars": -54.78,
+      "days_held": 1,
+      "dte_remaining": 41
     },
     {
       "ticker": "ARKK",
@@ -125,8 +167,14 @@
       "contracts": 2,
       "signal_score": 0.74,
       "position_size_pct": 0.5,
-      "high_water": 0.0,
-      "rationale": "EMA9/21 bullish; IV rank 29% (cheap); RS +6.6% vs SPY"
+      "high_water": 0.05157246645416127,
+      "rationale": "EMA9/21 bullish; IV rank 29% (cheap); RS +6.6% vs SPY",
+      "current_premium": 2.2083,
+      "current_underlying": 77.2,
+      "pnl_pct": 5.16,
+      "pnl_dollars": 21.66,
+      "days_held": 1,
+      "dte_remaining": 41
     }
   ],
   "closed": [
