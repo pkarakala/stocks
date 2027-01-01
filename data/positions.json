@@ -15,12 +15,12 @@
       "position_size_pct": 0.5,
       "high_water": 0.055540016923051876,
       "rationale": "EMA9/21 bullish; IV rank 28% (cheap); RS +26.6% vs SPY",
-      "current_premium": 4.49,
-      "current_underlying": 212.92,
-      "pnl_pct": -30.17,
-      "pnl_dollars": -194.0,
-      "days_held": 7,
-      "dte_remaining": 35
+      "current_premium": 3.8932,
+      "current_underlying": 210.54,
+      "pnl_pct": -39.45,
+      "pnl_dollars": -253.68,
+      "days_held": 8,
+      "dte_remaining": 34
     },
     {
       "ticker": "APP",
@@ -37,12 +37,12 @@
       "position_size_pct": 0.5,
       "high_water": 0.05345298164567632,
       "rationale": "EMA9/21 bullish; IV rank 25% (cheap); RS +30.6% vs SPY",
-      "current_premium": 13.3303,
-      "current_underlying": 495.14,
-      "pnl_pct": -31.71,
-      "pnl_dollars": -618.97,
-      "days_held": 7,
-      "dte_remaining": 35
+      "current_premium": 12.2456,
+      "current_underlying": 493.24,
+      "pnl_pct": -37.27,
+      "pnl_dollars": -727.44,
+      "days_held": 8,
+      "dte_remaining": 34
     },
     {
       "ticker": "ANET",
@@ -59,12 +59,12 @@
       "position_size_pct": 0.5,
       "high_water": 0.0,
       "rationale": "EMA9/21 bullish; IV rank 30% (cheap); RS +27.0% vs SPY",
-      "current_premium": 5.5606,
-      "current_underlying": 233.24,
-      "pnl_pct": -25.86,
-      "pnl_dollars": -193.94,
-      "days_held": 1,
-      "dte_remaining": 41
+      "current_premium": 4.6313,
+      "current_underlying": 228.02,
+      "pnl_pct": -38.25,
+      "pnl_dollars": -286.87,
+      "days_held": 2,
+      "dte_remaining": 40
     },
     {
       "ticker": "SHOP",
@@ -81,12 +81,12 @@
       "position_size_pct": 0.5,
       "high_water": 0.0,
       "rationale": "EMA9/21 bullish; IV rank 25% (cheap); RS +28.7% vs SPY",
-      "current_premium": 5.0873,
-      "current_underlying": 176.06,
-      "pnl_pct": -10.28,
-      "pnl_dollars": -58.27,
-      "days_held": 1,
-      "dte_remaining": 41
+      "current_premium": 4.3412,
+      "current_underlying": 172.11,
+      "pnl_pct": -23.44,
+      "pnl_dollars": -132.88,
+      "days_held": 2,
+      "dte_remaining": 40
     }
   ],
   "closed": [
